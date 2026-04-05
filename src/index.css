@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* THIS LINE ENABLES THE .dark CLASS STRATEGY IN V4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Global body styling to ensure background is always correct */
+@layer base {
+  body {
+    @apply bg-gray-50 text-slate-900 transition-colors duration-300;
+  }
+  .dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
